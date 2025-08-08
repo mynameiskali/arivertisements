@@ -9,5 +9,15 @@
   "bg": "#000",
   "fg": "#f00",
   "license": "CC-BY-NC-SA 4.0"
+ },
+ {
+  "filename": "catgirls-c.gif",
+  "alt": "A scrolling, slowly flashing rainbow text on a dark background reading \"Single, lonely, C developer catgirls in your area!\"",
+  "to": "https://www.c-language.org/",
+  "author": "Arija A.",
+  "email": "ari@ari.lt",
+  "bg": "#1e1e1e",
+  "fg": "#fbfbfb",
+  "license": "CC-BY-NC-SA 4.0"
  }
 ]
