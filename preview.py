@@ -17,7 +17,9 @@ PORT: t.Final[int] = 8000
 
 def parse_meta(filepath: str) -> t.Dict[str, str]:
     """Parse metadata file into a dictionary"""
+
     meta: t.Dict[str, str] = {}
+
     with open(filepath, "r", encoding="utf-8") as f:
         for line in f:
             line = line.strip()
@@ -25,6 +27,11 @@ def parse_meta(filepath: str) -> t.Dict[str, str]:
                 continue
             key, val = line.split(":", 1)
             meta[key.lower()] = val.strip()
+
+    for rkey in ("filename", "alt", "author", "email", "statement"):
+        if rkey not in meta:
+            raise ValueError(f"{rkey} missing in metadata {filepath!r}!")
+
     return meta
 
 
