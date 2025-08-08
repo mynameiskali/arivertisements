@@ -1,0 +1,8 @@
+Filename: meney.png
+To: https://shittyweb.org/?money=big
+Alt: A dimmed money background with foreground reading "CLICK HERE FOR FREE MONEY" in yellow, surrounded by fire emojis.
+Author: Arija A.
+Email: ari@ari.lt
+Statement: I hereby affirm that the image money.png is my own original and verifiable work, and I license it under the CC-BY-NC-SA-4.0 for use in the Arivertisements project.
+Fg: #1aff1a
+Bg: #000
