@@ -41,6 +41,8 @@ def parse_meta(fp) -> t.Dict[str, str]:
         if rkey not in final:
             raise ValueError(f"{rkey} missing in metadata {fp.name!r}!")
 
+    final["license"] = "CC-BY-NC-SA 4.0"
+
     return final
 
 
