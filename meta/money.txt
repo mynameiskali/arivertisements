@@ -1,5 +1,5 @@
 Filename: money.png
-To: https://shittyweb.org/?money=big
+To: https://shittyweb.org/free-money.xhtml
 Alt: A dimmed money background with foreground reading "CLICK HERE FOR FREE MONEY" in yellow, surrounded by fire emojis.
 Author: Arija A.
 Email: ari@ari.lt
