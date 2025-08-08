@@ -43,6 +43,9 @@ def parse_meta(fp) -> t.Dict[str, str]:
 
     final["license"] = "CC-BY-NC-SA 4.0"
 
+    if not os.path.isfile(os.path.join("img", final["filename"])):
+        raise ValueError(f"{final["filename"]!r} is missing in metadata {fp.name!r}!")
+
     return final
 
 
