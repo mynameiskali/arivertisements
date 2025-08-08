@@ -19,5 +19,15 @@
   "bg": "#1e1e1e",
   "fg": "#fbfbfb",
   "license": "CC-BY-NC-SA 4.0"
+ },
+ {
+  "filename": "pain.png",
+  "to": "https://pain.agency",
+  "alt": "Pain",
+  "author": "jjj333_p",
+  "email": "jjj333.p.1325@gmail.com",
+  "fg": "#884850",
+  "bg": "#958873",
+  "license": "CC-BY-NC-SA 4.0"
  }
 ]
