@@ -50,3 +50,20 @@ Source: https://... (either original source, upstream source, or URL of your PR/
 ```
 
 You may submit up to 5 Aritisements per domain by the same author.
+
+## PRs
+
+If you do not have a <https://git.ari.lt/> account, you can copy this repository to your preferred git forge and commit there, emailing the URL to:
+
+```
+Arija A. <ari@ari.lt>
+
+OpenPGP key ID (RSA4096): 5594A925063F3E68885A8F42B6B1654EDCB0F20C
+OpenPGP key ID (ECC): 20A6FBAC2E07A6256E5A435A841A60BFE0406195
+```
+
+This will be registered as a pull request by a manual `git pull <url>`. If the repository is private, please also add my public SSH key for access:
+
+```
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIHiwjttrKpxU7aQY3H/CnZG8vFxI7pRPzvXI3348XGI3 ari@ari.lt
+```
