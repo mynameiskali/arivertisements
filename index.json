@@ -21,6 +21,16 @@
   "license": "CC-BY-NC-SA 4.0"
  },
  {
+  "filename": "meney.png",
+  "to": "https://shittyweb.org/?money=big",
+  "alt": "A dimmed money background with foreground reading \"CLICK HERE FOR FREE MONEY\" in yellow, surrounded by fire emojis.",
+  "author": "Arija A.",
+  "email": "ari@ari.lt",
+  "fg": "#1aff1a",
+  "bg": "#000",
+  "license": "CC-BY-NC-SA 4.0"
+ },
+ {
   "filename": "pain.png",
   "to": "https://pain.agency",
   "alt": "Pain",
