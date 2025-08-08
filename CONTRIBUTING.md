@@ -1,6 +1,6 @@
-# Contributing to Aritisements
+# Contributing to Arivertisements
 
-By contributing your Aritisements ("images") to Aritisements, you affirm that:
+By contributing your Arivertisements ("images") to Arivertisements, you affirm that:
 
 - The image is your original, verifiable work.
 - You license your image under **Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)** ([full license](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.en)). This means your image can be shared, copied, distributed, remixed, adapted, and built upon non-commercially, provided proper credit is given, and derivative works use the same license.
@@ -45,11 +45,11 @@ Filename: example-com-meow.png
 Alt: Alternative text for blind folks.
 Author: your name/username/ID/...
 Email: your@email.com
-Statement: I hereby affirm that the image example-com-meow.png is my own original and verifiable work, and I license it under the CC-BY-NC-SA-4.0 for use in the Aritisements project.
+Statement: I hereby affirm that the image example-com-meow.png is my own original and verifiable work, and I license it under the CC-BY-NC-SA-4.0 for use in the Arivertisements project.
 Source: https://... (either original source, upstream source, or URL of your PR/commit, optional)
 ```
 
-You may submit up to 5 Aritisements per domain by the same author.
+You may submit up to 5 Arivertisements per domain by the same author.
 
 ## PRs
 
