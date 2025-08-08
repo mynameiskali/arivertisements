@@ -1,7 +1,6 @@
 Filename: ari-lt-horses.png
 Alt: A cartoon face with red/black splied-dyed hair and tears faces a horse on a dark background with many letter "A"s. Text reads "ARI.LT vs THE HORSES" and "(please help me win im scared)"
 Author: Arija A.
-Author_Website: https://ari.lt/
-Contact: ari@ari.lt
+Email: ari@ari.lt
 Statement: I hereby affirm that the image ari-lt-horses.png is my own original and verifiable work, and I license it under the CC-BY-NC-SA-4.0 for use in the Aritisements project.
 Source: https://ari.lt/static/img/ad.png

@@ -44,8 +44,7 @@ Your pull request should:
 Filename: example-com-meow.png
 Alt: Alternative text for blind folks.
 Author: your name/username/ID/...
-Author_Website: https://yourwebsite/ (optional)
-Contact: your@email.com
+Email: your@email.com
 Statement: I hereby affirm that the image example-com-meow.png is my own original and verifiable work, and I license it under the CC-BY-NC-SA-4.0 for use in the Aritisements project.
 Source: https://... (either original source, upstream source, or URL of your PR/commit, optional)
 ```

@@ -37,7 +37,7 @@ def parse_meta(fp) -> t.Dict[str, str]:
     if not stated:
         raise ValueError(f"License statement missing in metadata {fp.name!r}!")
 
-    for rkey in ("filename", "alt", "author", "contact"):
+    for rkey in ("filename", "alt", "author", "email"):
         if rkey not in final:
             raise ValueError(f"{rkey} missing in metadata {fp.name!r}!")
 
