@@ -1,0 +1,44 @@
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "meta/**"
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    container: catthehacker/ubuntu:act-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GIT_TOKEN }}
+
+      - name: Set up repository
+        run: |
+          git reset --hard
+          git pull
+          git reset --hard
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.10"
+
+      - name: Generate index.json
+        run: |
+          python3 index.py
+
+      - name: Stage the changes
+        run: |
+          git add index.json
+
+      - name: Commit and Push Changes
+        run: |
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git config --local user.email "index@localhost"
+            git config --local user.name "index.json CI/CD"
+            git commit -am "[skip ci] Update index.json" || echo "No changes to commit"
+            git push origin HEAD -f
+          fi
