@@ -42,6 +42,7 @@ Your pull request should:
 
 ```
 Filename: example-com-meow.png
+To: https://... (where to take the user, optional)
 Alt: Alternative text for blind folks.
 Author: your name/username/ID/...
 Email: your@email.com
