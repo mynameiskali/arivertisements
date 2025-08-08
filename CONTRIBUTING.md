@@ -70,4 +70,4 @@ ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIHiwjttrKpxU7aQY3H/CnZG8vFxI7pRPzvXI3348XGI3
 
 As a last resort, you can simply E-Mail me the meta file and the image and I will push an unsigned commit forged as you. Although, you must add explicit agreement to be forged and unsigned such as:
 
-> I am okay with you forging an unsigned git commit for me based on the provided metadata file and I affirm the contribution rules and conditions.
+> I am okay with you forging an unsigned git commit for me based on the provided metadata file and I affirm the contribution rules and conditions at <https://git.ari.lt/ari.lt/arivertisements/src/branch/main/CONTRIBUTING.md>.
