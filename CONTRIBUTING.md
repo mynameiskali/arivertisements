@@ -67,3 +67,5 @@ This will be registered as a pull request by a manual `git pull <url>`. If the r
 ```
 ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIHiwjttrKpxU7aQY3H/CnZG8vFxI7pRPzvXI3348XGI3 ari@ari.lt
 ```
+
+As a last resort, you can simply E-Mail me the meta file and the image and I will push an unsigned commit forged as you.
