@@ -48,6 +48,8 @@ Author: your name/username/ID/...
 Email: your@email.com
 Statement: I hereby affirm that the image example-com-meow.png is my own original and verifiable work, and I license it under the CC-BY-NC-SA-4.0 for use in the Arivertisements project.
 Source: https://... (either original source, upstream source, or URL of your PR/commit, optional)
+Fg: #abc (optional foreground colour)
+Bg: #000 (optional background colour)
 ```
 
 You may submit up to 5 Arivertisements per domain by the same author.

@@ -5,3 +5,5 @@ Author: Arija A.
 Email: ari@ari.lt
 Statement: I hereby affirm that the image ari-lt-horses.png is my own original and verifiable work, and I license it under the CC-BY-NC-SA-4.0 for use in the Aritisements project.
 Source: https://ari.lt/static/img/ad.png
+Bg: #000
+Fg: #f00
