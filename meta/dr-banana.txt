@@ -1,0 +1,8 @@
+Filename: dr-banana.png
+To: https://shittyweb.org/truth.xhtml
+Alt: A title reading "Dr.Banana discovered moneys in your rectum" and a message under it reading "Click here to schedule an opium enema today!"
+Author: Nathan Smith
+Email: nathansmith@disroot.org
+Statement: I hereby affirm that the image dr-banana.png is my own original and verifiable work, and I license it under the CC-BY-NC-SA-4.0 for use in the Arivertisements project.
+Fg: #ffff00
+Bg: #000000
