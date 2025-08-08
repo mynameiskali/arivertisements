@@ -6,6 +6,8 @@
   "author": "Arija A.",
   "email": "ari@ari.lt",
   "source": "https://ari.lt/static/img/ad.png",
+  "bg": "#000",
+  "fg": "#f00",
   "license": "CC-BY-NC-SA 4.0"
  }
 ]
