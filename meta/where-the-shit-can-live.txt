@@ -1,0 +1,8 @@
+Filename: where-the-shit-can-live.gif
+To: https://shittyweb.org
+Alt: A stretched restaurant with "Shitty Web" on the left, "Where the shit can live" on the right, and a demon restaurant owner somewhere in the middle.
+Author: Nathan Smith
+Email: nathansmith@disroot.org
+Statement: I hereby affirm that the image where-the-shit-can-live.gif is my own original and verifiable work, and I license it under the CC-BY-NC-SA-4.0 for use in the Arivertisements project.
+Fg: #ff0000
+Bg: #000000
