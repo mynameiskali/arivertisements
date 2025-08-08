@@ -21,6 +21,16 @@
   "license": "CC-BY-NC-SA 4.0"
  },
  {
+  "filename": "dr-banana.png",
+  "to": "https://shittyweb.org/truth.xhtml",
+  "alt": "A title reading \"Dr.Banana discovered moneys in your rectum\" and a message under it reading \"Click here to schedule an opium enema today!\"",
+  "author": "Nathan Smith",
+  "email": "nathansmith@disroot.org",
+  "fg": "#ffff00",
+  "bg": "#000000",
+  "license": "CC-BY-NC-SA 4.0"
+ },
+ {
   "filename": "money.png",
   "to": "https://shittyweb.org/free-money.xhtml",
   "alt": "A dimmed money background with foreground reading \"CLICK HERE FOR FREE MONEY\" in yellow, surrounded by fire emojis.",
@@ -38,6 +48,16 @@
   "email": "jjj333.p.1325@gmail.com",
   "fg": "#884850",
   "bg": "#958873",
+  "license": "CC-BY-NC-SA 4.0"
+ },
+ {
+  "filename": "where-the-shit-can-live.gif",
+  "to": "https://shittyweb.org",
+  "alt": "A stretched restaurant with \"Shitty Web\" on the left, \"Where the shit can live\" on the right, and a demon restaurant owner somewhere in the middle.",
+  "author": "Nathan Smith",
+  "email": "nathansmith@disroot.org",
+  "fg": "#ff0000",
+  "bg": "#000000",
   "license": "CC-BY-NC-SA 4.0"
  }
 ]
