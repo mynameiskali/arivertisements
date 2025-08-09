@@ -11,6 +11,16 @@
   "license": "CC-BY-NC-SA 4.0"
  },
  {
+  "filename": "arivertise.png",
+  "to": "https://ad.ari.lt/",
+  "alt": "Image split in half: first half is text in light grey reading \"Arivertise today!\" on a blue background, the other half is a 3 column list with the bullet points being hearts listing \"minimal horses, Cool people, So much rizz\" (1/3), \"Much nerding, So artistic, Extremely woke\" (2/3), \"Secure, Fast, Minimal\" (3/3). Below the list there text \"Join us today: we are waiting\" surrounded in 3 purple eyes on each side.",
+  "author": "Arija A.",
+  "email": "ari@ari.lt",
+  "fg": "#b7b7b7",
+  "bg": "#3a6ea5",
+  "license": "CC-BY-NC-SA 4.0"
+ },
+ {
   "filename": "catgirls-c.gif",
   "alt": "A scrolling, slowly flashing rainbow text on a dark background reading \"Single, lonely, C developer catgirls in your area!\"",
   "to": "https://www.c-language.org/",
