@@ -6,6 +6,8 @@ labels: [image]
 assignees: [ari]
 ---
 
+_Please read this template and check all that apply._
+
 # Contributing to Arivertisements
 
 - [ ] By contributing your Arivertisements ("images") to Arivertisements, you affirm that:
@@ -31,8 +33,8 @@ assignees: [ari]
 
 ## Signing Your PR
 
-- Each commit (or significant commits) must (should) be cryptographically signed with OpenPGP.
-- Please include a `Signed-off-by` line in your commits with your preferred name/username and a public email.
+- [ ] Each commit (or significant commits) must (should) be cryptographically signed with OpenPGP.
+- [ ] Include a `Signed-off-by` line in your commits using your preferred or legal name, username, alias, or ID, plus a non-disposable public email.
 
 ## PR submission checklist
 
@@ -43,7 +45,7 @@ Please confirm the following before submitting:
   - Format: PNG, JPEG, GIF, BMP, or SVG
   - Max size: 512 KB
   - Optimized image (e.g., optipng for PNG)
-  - Renders correctly in Chromium and Firefox browsers when embedded
+  - Renders correctly in Chromium-based and Firefox-based browsers when embedded
   - Not explicitly promotional or requiring context to understand
 - [ ] Created a metadata `.txt` file matching your image in the `meta` directory, including:
 
