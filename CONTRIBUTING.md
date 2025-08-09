@@ -24,7 +24,7 @@ By contributing your Arivertisements ("images") to Arivertisements, you affirm t
 
 To contribute, submit a (preferably) **signed pull request**:
 
-- Each commit (or all significant commits) must (should) be cryptographically signed with OpenPGP.
+- Each commit (or all significant commits) must (should) be cryptographically signed with OpenPGP (optional, but highly preferred)
 - Include a `Signed-off-by` line in your commits using your preferred or legal name, username, alias, or ID, plus a non-disposable public email.
 
 Your pull request should:

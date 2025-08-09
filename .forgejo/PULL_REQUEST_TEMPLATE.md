@@ -33,7 +33,7 @@ _Please read this template and check all that apply._
 
 ## Signing Your PR
 
-- [ ] Each commit (or significant commits) must (should) be cryptographically signed with OpenPGP.
+- [ ] Each commit (or significant commits) must (should) be cryptographically signed with OpenPGP (optional, but highly preferred)
 - [ ] Include a `Signed-off-by` line in your commits using your preferred or legal name, username, alias, or ID, plus a non-disposable public email.
 
 ## PR submission checklist
