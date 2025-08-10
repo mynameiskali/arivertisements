@@ -2,6 +2,7 @@
 # -*- coding: utf-8 -*-
 """Generate index.json"""
 
+import base64
 import json
 import os
 import typing as t
@@ -41,6 +42,9 @@ def parse_meta(fp) -> t.Dict[str, str]:
         if rkey not in final:
             raise ValueError(f"{rkey} missing in metadata {fp.name!r}!")
 
+    final["contact"] = base64.b85encode(final["contact"].encode("ascii")).decode(
+        "ascii"
+    )
     final["license"] = "CC-BY-NC-SA 4.0"
 
     if not os.path.isfile(os.path.join("img", final["filename"])):
