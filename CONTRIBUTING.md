@@ -45,7 +45,7 @@ Filename: example-com-meow.png
 To: https://... (where to take the user, optional)
 Alt: Alternative text for blind folks.
 Author: your name/username/ID/...
-Email: your@email.com
+Contact: your at email.com (with the 'at' (it will be replaced with '@' to avoid scraping))
 Statement: I hereby affirm that the image example-com-meow.png is my own original and verifiable work, and I license it under the CC-BY-NC-SA-4.0 for use in the Arivertisements project.
 Source: https://... (either original source, upstream source, or URL of your PR/commit, optional)
 Fg: #abc (optional foreground colour)

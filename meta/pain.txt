@@ -2,7 +2,7 @@ Filename: pain.png
 To: https://pain.agency
 Alt: Pain
 Author: jjj333_p
-Email: jjj333.p.1325@gmail.com
+Contact: jjj333.p.1325 at gmail.com
 Statement: I hereby affirm that the image example-com-meow.png is my own original and verifiable work, and I license it under the CC-BY-NC-SA-4.0 for use in the Arivertisements project.
 Fg: #884850
 Bg: #958873

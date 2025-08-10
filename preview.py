@@ -28,7 +28,7 @@ def parse_meta(filepath: str) -> t.Dict[str, str]:
             key, val = line.split(":", 1)
             meta[key.lower()] = val.strip()
 
-    for rkey in ("filename", "alt", "author", "email", "statement"):
+    for rkey in ("filename", "alt", "author", "contact", "statement"):
         if rkey not in meta:
             raise ValueError(f"{rkey} missing in metadata {filepath!r}!")
 
@@ -41,13 +41,13 @@ def build_embed_html(meta: t.Dict[str, str], image_filename: str) -> str:
     bg: str = meta.get("bg") or meta.get("theme-color", "#000")
     fg: str = meta.get("fg") or ("#fbfbfb" if bg == "#1e1e1e" else "#1aff1a")
 
-    description: str = f'{meta.get("alt")} by {meta.get("author")}'
+    description: str = f'{meta.get("alt")} (image by {meta.get("author")})'
     license_: str = meta.get("license", "CC-BY-NC-SA 4.0")
     theme_color: str = meta.get("theme-color", bg)
     alt_text: str = meta.get("alt", "")
     to_link: str = meta.get("to", "#")
     author: str = meta.get("author", "")
-    email: str = meta.get("email", "")
+    contact: str = meta.get("contact", "").replace(" at ", "@")
     # statement: str = meta.get("statement", "")
     source: t.Optional[str] = meta.get("source")
 
@@ -56,7 +56,7 @@ def build_embed_html(meta: t.Dict[str, str], image_filename: str) -> str:
     alt_text_esc: str = html.escape(alt_text)
     to_link_esc: str = html.escape(to_link)
     author_esc: str = html.escape(author)
-    email_esc: str = html.escape(email)
+    contact_esc: str = "".join(f"&#{ord(c)};" for c in contact)
     # statement_esc = html.escape(statement)
     # source_esc: str = html.escape(source) if source else ""
 
@@ -76,7 +76,7 @@ def build_embed_html(meta: t.Dict[str, str], image_filename: str) -> str:
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>{html.escape(image_filename)}</title>
 <meta name="description" content="{description_esc}" />
-
+<meta name="author" content="{author_esc}" />
 <meta name="license" content="{license_esc}" />
 <meta name="theme-color" content="{theme_color}" />
 <style>
@@ -114,7 +114,7 @@ height: auto;
 <a href="{to_link_esc}" rel="noopener noreferrer" target="_blank">
 <img src="{img_src}" loading="lazy" width="722" height="84" alt="{alt_text_esc}" />
 </a>
-<p><strong>&copy; <strong>{author_esc}</strong> &lt;<a href="mailto:{email_esc}">{email_esc}</a>&gt; under {license_esc}. {source_html}| <a href="https://ad.ari.lt/" rel="noopener noreferrer" target="_blank">Arivertisements</a></strong></p>
+<p><strong>&copy; <strong>{author_esc}</strong> &lt;<a href="mailto:{contact_esc}">contact</a>&gt; under {license_esc}. {source_html}| <a href="https://ad.ari.lt/" rel="noopener noreferrer" target="_blank">Arivertisements</a></strong></p>
 </body>
 </html>"""
 
